@@ -1,0 +1,71 @@
+# 编译输出
+backend/mall-core/target/
+backend/mall-core/*.jar
+backend/mall-core/*.class
+frontend/dist/
+frontend/node_modules/
+
+# IDE配置
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# 测试文件
+test-*.html
+test-*.js
+debug-*.html
+diagnose-*.html
+
+# 依赖库（应通过包管理器安装）
+backend/mall-core/lib/
+
+# 数据库临时文件
+*.sql.bak
+backup/
+
+# 编译文件
+*.class
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# 环境变量
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
